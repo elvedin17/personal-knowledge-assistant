@@ -1,0 +1,6 @@
+.venv
+.git
+__pycache__
+*.pyc
+notes.db
+notes.json

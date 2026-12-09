@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Knowledge Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/app.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <header class="header">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL SPACE</p>
+                <h1>Knowledge Assistant</h1>
+                <p class="subtitle">Keep your thoughts organized and easy to find.</p>
+            </div>
+            <span class="note-count" id="note-count">0 notes</span>
+        </header>
+
+        <section class="panel">
+            <h2>Add a note</h2>
+            <form id="note-form">
+                <label for="note-content">What would you like to remember?</label>
+                <div class="form-row">
+                    <input
+                        id="note-content"
+                        name="content"
+                        type="text"
+                        placeholder="Write a note..."
+                        required
+                    >
+                    <button type="submit">Add note</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="notes-section">
+            <div class="notes-heading">
+                <div>
+                    <h2>Your notes</h2>
+                    <p>Search through everything you have saved.</p>
+                </div>
+                <input id="search-input" type="search" placeholder="Search notes...">
+            </div>
+
+            <p id="status-message" class="status-message"></p>
+            <ul id="notes-list" class="notes-list"></ul>
+        </section>
+    </main>
+</body>
+</html>

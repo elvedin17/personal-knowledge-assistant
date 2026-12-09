@@ -1,0 +1,18 @@
+# Local databases and personal note data
+notes.db
+notes.json
+
+# Python virtual environment and generated files
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local secrets
+.env
+
+# Accidental editor artifact
+static/app.jscd
+
+# Clean, privacy-safe snapshot prepared for GitHub
+_github_release/
